@@ -1,3 +1,6 @@
+089-CS-3-02.
+![image](https://github.com/textrix/img/assets/76541291/4015d8ce-5074-4919-ba87-abe5aeeeb3dd)
+
 089-CS-4-06.
 ![image](https://github.com/textrix/img/assets/76541291/c7099bec-f5fd-4ac0-b990-6a326968039f)
 
