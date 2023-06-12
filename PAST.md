@@ -1,3 +1,6 @@
+077-IM-4-06.
+![image](https://github.com/textrix/img/assets/76541291/0b2ca4ca-5460-4329-878e-cf36fd02c9d6)
+
 077-IM-3-06.
 ![image](https://github.com/textrix/img/assets/76541291/72ea798d-7e25-4f66-b8b8-5ec56bfe0225)
 
