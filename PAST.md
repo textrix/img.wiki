@@ -1,3 +1,6 @@
+081-IM-3-06.
+![image](https://github.com/textrix/img/assets/76541291/bd619b74-0d8a-4daf-9ece-a81eaa01959b)
+
 078-IM-2-06.
 ![image](https://github.com/textrix/img/assets/76541291/999951cf-643a-4f78-9964-fc0486efe5fa)
 
