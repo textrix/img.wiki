@@ -1,3 +1,6 @@
+084-IM-3-02.
+![image](https://github.com/textrix/img/assets/76541291/ad8981ce-8292-4351-add5-e32518af297f)
+
 084-IM-1-13.
 ![image](https://github.com/textrix/img/assets/76541291/82834a02-72d8-46eb-ac27-7f97114f4a90)
 
