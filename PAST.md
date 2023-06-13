@@ -1,3 +1,6 @@
+117-CS-2-01.
+![image](https://github.com/textrix/img/assets/76541291/44b61354-c84b-4d0c-a95c-5e05ef2682d5)
+
 116-CS-4-02.
 ![image](https://github.com/textrix/img/assets/76541291/598bb371-94da-42c9-af9a-7f4d22b9fce3)
 
