@@ -4,6 +4,9 @@
 125-CS-2-06.\
 ![image](https://github.com/textrix/img/assets/76541291/4f41b23a-96fa-4710-913e-2c407d7bbc3b)
 
+121-IM-4-06.\
+![image](https://github.com/textrix/img/assets/76541291/71714d33-8565-4550-8862-bef9199e3ee4)
+
 121-IM-2-04.\
 ![image](https://github.com/textrix/img/assets/76541291/66d6664c-d961-4c61-b834-58b1025fd486)
 
