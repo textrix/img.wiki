@@ -70,11 +70,14 @@
 099-CS-2-06.\
 ![image](https://github.com/textrix/img/assets/76541291/67449e22-34e7-4664-abc8-b3eba57f9d83)
 
+098-IM-2-04.\
+![image](https://github.com/textrix/img/assets/76541291/0fa8573e-a290-4aca-9595-4bfe5bf7d3d0)
+
 096-IM-3-02.\
 ![image](https://github.com/textrix/img/assets/76541291/94faea1a-e7bb-4d20-a247-766ba0184516)
 
-098-IM-2-04.\
-![image](https://github.com/textrix/img/assets/76541291/0fa8573e-a290-4aca-9595-4bfe5bf7d3d0)
+095-IM-2-06.\
+![image](https://github.com/textrix/img/assets/76541291/0c7af490-b50d-468f-b410-4b047ea6743e)
 
 090-IM-4-03.\
 ![image](https://github.com/textrix/img/assets/76541291/eab86280-6b3a-4a71-8224-9bbd9eb55936)
