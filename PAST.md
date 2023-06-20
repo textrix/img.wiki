@@ -73,6 +73,9 @@
 096-IM-3-02.\
 ![image](https://github.com/textrix/img/assets/76541291/94faea1a-e7bb-4d20-a247-766ba0184516)
 
+098-IM-2-04.\
+![image](https://github.com/textrix/img/assets/76541291/0fa8573e-a290-4aca-9595-4bfe5bf7d3d0)
+
 090-IM-4-03.\
 ![image](https://github.com/textrix/img/assets/76541291/eab86280-6b3a-4a71-8224-9bbd9eb55936)
 
