@@ -37,6 +37,9 @@
 108-CS-2-03.\
 ![image](https://github.com/textrix/img/assets/76541291/ece02fcc-6cf7-49a2-bbf3-e298b97defa0)
 
+107-IM-4-06.\
+![image](https://github.com/textrix/img/assets/76541291/64562307-e9a0-4299-a79c-e119792c58cf)
+
 102-IM-4-04.\
 ![image](https://github.com/textrix/img/assets/76541291/08398537-10e4-4d38-b799-3e7994030fa1)
 
