@@ -49,6 +49,9 @@
 102-IM-4-04.\
 ![image](https://github.com/textrix/img/assets/76541291/08398537-10e4-4d38-b799-3e7994030fa1)
 
+102-IM-3-06.\
+![image](https://github.com/textrix/img/assets/76541291/9c94a086-8c37-488a-8c0d-e8790056fd3a)
+
 101-CS-3-06.\
 ![image](https://github.com/textrix/img/assets/76541291/50b92e21-9008-434f-8e25-364f94c9847b)
 
