@@ -118,6 +118,9 @@
 078-IM-3-06.\
 ![image](https://github.com/textrix/img/assets/76541291/f406df38-8127-4e40-a966-5a844a4508d2)
 
+078-IM-4-06.\
+![image](https://github.com/textrix/img/assets/76541291/4c419cd0-ff69-452a-aeaf-590f56a9dc76)
+
 077-IM-4-05.\
 ![image](https://github.com/textrix/img/assets/76541291/52a9a3ee-a519-4aa2-9303-e3c971122aec)
 
