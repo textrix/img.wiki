@@ -67,6 +67,9 @@
 099-IM-3-01.\
 ![image](https://github.com/textrix/img/assets/76541291/22685d4e-5611-4b0f-90ee-d9e90bcd44b7)
 
+099-CS-2-06.\
+![image](https://github.com/textrix/img/assets/76541291/67449e22-34e7-4664-abc8-b3eba57f9d83)
+
 096-IM-3-02.\
 ![image](https://github.com/textrix/img/assets/76541291/94faea1a-e7bb-4d20-a247-766ba0184516)
 
