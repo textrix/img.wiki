@@ -82,6 +82,9 @@
 095-IM-2-06.\
 ![image](https://github.com/textrix/img/assets/76541291/0c7af490-b50d-468f-b410-4b047ea6743e)
 
+092-IM-2-06.\
+![image](https://github.com/textrix/img/assets/76541291/afe76edf-7581-47c6-8604-292933915f70)
+
 090-IM-4-03.\
 ![image](https://github.com/textrix/img/assets/76541291/eab86280-6b3a-4a71-8224-9bbd9eb55936)
 
