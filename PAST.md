@@ -7,6 +7,9 @@
 125-IM-4-04.\
 ![image](https://github.com/textrix/img/assets/76541291/9a1fd9a8-f6c6-4a36-aec9-16b910c48aa3)
 
+125-IM-2-04.\
+![image](https://github.com/textrix/img/assets/76541291/7844c163-b126-47c9-9c33-f080028277a8)
+
 125-CS-2-06.\
 ![image](https://github.com/textrix/img/assets/76541291/4f41b23a-96fa-4710-913e-2c407d7bbc3b)
 
@@ -40,7 +43,7 @@
 101-CS-3-06.\
 ![image](https://github.com/textrix/img/assets/76541291/50b92e21-9008-434f-8e25-364f94c9847b)
 
-096-IM-3-02.
+096-IM-3-02.\
 ![image](https://github.com/textrix/img/assets/76541291/94faea1a-e7bb-4d20-a247-766ba0184516)
 
 090-IM-4-03.\
