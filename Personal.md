@@ -6,4 +6,4 @@
 
 ![image](https://github.com/textrix/img/assets/76541291/86dc700b-1960-49f9-bae7-f8e689e542f2)
 
-![image](https://github.com/textrix/img/assets/76541291/70990a18-ec92-48d9-b147-79d407fa619f)
+![image](https://github.com/textrix/img/assets/76541291/de1eb725-a65a-468a-86b6-26c0463f00c7)
