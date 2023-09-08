@@ -9,3 +9,5 @@ Welcome to the img wiki!
 [[DS]] [[DS-1]]
 
 [[PAST]]
+
+[[Personal]]
