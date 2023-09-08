@@ -37,3 +37,6 @@
 21 ![image](https://github.com/textrix/img/assets/76541291/ab365596-674a-4df7-aaf8-904827e52a6a)
 
 22 ![image](https://github.com/textrix/img/assets/76541291/95f02da9-e3ea-4c73-821f-7ce5ad5967db)
+
+23 ![image](https://github.com/textrix/img/assets/76541291/52eb18d3-727e-400f-a989-14342c7c7be9)
+
