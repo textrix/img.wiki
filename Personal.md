@@ -59,3 +59,7 @@
 32 ![image](https://github.com/textrix/img/assets/76541291/d32aac90-11d8-4181-af1d-79555b4285d1)
 
 33 ![image](https://github.com/textrix/img/assets/76541291/93402265-fff8-4585-85e9-93521b44a2ae)
+
+34 ![image](https://github.com/textrix/img/assets/76541291/ecfe83e5-32e7-4cbf-a0eb-36566d693cf3)
+
+
