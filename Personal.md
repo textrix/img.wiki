@@ -69,3 +69,5 @@
 37 ![image](https://github.com/textrix/img/assets/76541291/6c1ee8ec-10fd-4989-b058-a8c85f86cff3)
 
 38 ![image](https://github.com/textrix/img/assets/76541291/afd457e7-2349-479a-a3b0-7ddc8b214564)
+
+39 ![image](https://github.com/textrix/img/assets/76541291/064487ce-86be-41dc-afce-08dd699ecbd6)
