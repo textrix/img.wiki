@@ -71,3 +71,5 @@
 38 ![image](https://github.com/textrix/img/assets/76541291/afd457e7-2349-479a-a3b0-7ddc8b214564)
 
 39 ![image](https://github.com/textrix/img/assets/76541291/064487ce-86be-41dc-afce-08dd699ecbd6)
+
+40 ![image](https://github.com/textrix/img/assets/76541291/67d90ee4-1b4a-4310-b3e4-9bca566b8332)
