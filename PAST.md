@@ -1,3 +1,6 @@
+132-IM-3-03.\
+![image](https://github.com/textrix/img/assets/76541291/feea7f27-26d1-4ed6-9864-50b88c9f28b1)
+
 127-IM-4-05.\
 ![image](https://github.com/textrix/img/assets/76541291/0afc14f5-a0f8-4e62-b2b8-71564a09f439)
 
